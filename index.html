@@ -1,1 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sampreeta SV | Portfolio</title>
 
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #111827;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        .hero {
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            color: #38bdf8;
+        }
+
+        .hero h3 {
+            font-size: 22px;
+            margin: 10px 0;
+        }
+
+        .hero p, .about p {
+            color: #cbd5e1;
+            max-width: 750px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 22px;
+            margin-top: 20px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 22px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .card a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                gap: 15px;
+            }
+
+            nav a {
+                margin-left: 8px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Sampreeta SV</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h3>Hello, Welcome to My Portfolio!</h3>
+
+    <h1>I'm Sampreeta SV</h1>
+
+    <h3>Aspiring AI & Machine Learning Developer</h3>
+
+    <p>
+        B.Sc. Artificial Intelligence and Machine Learning student
+        passionate about technology, programming and innovation.
+        I enjoy building real-world projects and exploring new technologies.
+    </p>
+
+    <a href="#projects" class="btn">Explore My Projects</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a B.Sc. Artificial Intelligence and Machine Learning student
+        interested in Python programming, web development, database
+        management and machine learning.
+
+        I have hands-on project experience, including an Employee
+        Payroll and Attendance Tracker and an Auditing App.
+
+        I am continuously learning new technologies and improving
+        my technical and problem-solving skills.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Technical Skills</h2>
+
+    <div class="skills">
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Python, SQL</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, Flask</p>
+        </div>
+
+        <div class="card">
+            <h3>AI & Machine Learning</h3>
+            <p>Machine Learning, Data Analysis</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <p>VS Code, GitHub, MySQL</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Employee Payroll & Attendance Tracker</h3>
+
+            <p>
+                A web-based application for employee attendance,
+                payroll processing, leave management and employee records.
+            </p>
+
+            <br>
+
+            <a href="https://github.com/sampreetashanmugam06-design/employee-payroll-attendance-tracker"
+               target="_blank">View on GitHub →</a>
+        </div>
+
+        <div class="card">
+            <h3>Auditing App</h3>
+
+            <p>
+                A project focused on simplifying auditing activities
+                and managing audit-related information.
+            </p>
+
+            <br>
+
+            <a href="https://github.com/sampreetashanmugam06-design/aran-associates-audit"
+               target="_blank">View on GitHub →</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <p>Let's connect and explore opportunities together!</p>
+
+    <p>
+        GitHub:
+        <a href="https://github.com/sampreetashanmugam06-design">
+            Visit My GitHub
+        </a>
+    </p>
+
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/sampreeta-shanmugam-0b4584342/">
+            Visit My LinkedIn
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Sampreeta SV | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
